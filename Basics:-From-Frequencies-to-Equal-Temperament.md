@@ -161,7 +161,3 @@ for (i = 12; i < 14; ++i) {
 880
 932.3275230361799
 ```
-
-(*) The names of the intervals may seem off without prior knowledge in music
-here. That is so because they refer to positions within musical scales which
-are selections of the twelve notes and beyond the scope of this discussion.
