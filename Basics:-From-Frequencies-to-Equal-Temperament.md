@@ -5,10 +5,10 @@ case, the string swings twice as fast or, in other, more technical terms;
 has twice the frequency.
 Together with the note from a string swinging at full length we get the most
 consonant (musically pleasing in the sense of least tension and highest
-amount of neutrality) interval, called an "octave" (*).
+amount of neutrality) interval, called an "octave" **(*)**.
                                                                              
 When we take a third of the string instead, we have the string swing three
-times as fast and get a so called "perfect fifth" (*) in the next octave.
+times as fast and get a so called "perfect fifth" **(*)** in the next octave.
 This too sounds consonant, but introduces some harmonic content rather than
 just repeating the note - it's the next consonant interval (a.k.a. the 2nd
 "harmonic" or "overtone" when talking about components of complex sounds
@@ -161,3 +161,7 @@ for (i = 12; i < 14; ++i) {
 880
 932.3275230361799
 ```
+
+**(*)** _The names of the intervals may seem off without prior knowledge in music_
+_here. That is so because they refer to positions within musical scales which_
+_are selections of the twelve notes and beyond the scope of this discussion._
