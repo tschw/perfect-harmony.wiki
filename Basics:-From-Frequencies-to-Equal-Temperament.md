@@ -165,3 +165,7 @@ for (i = 12; i < 14; ++i) {
 **(*)** _The names of the intervals may seem off without prior knowledge in music_
 _here. That is so because they refer to positions within musical scales which_
 _are selections of the twelve notes and beyond the scope of this discussion._
+_Sorting the twelve notes we derive arranges neighboring notes with the distance_
+_of a **semitone** in respect to each other. The **fifth** is at a distance of **7 semitones**,_
+_ahead, but can also be reached going back by **5 semitones**, called a **fourth**, because_
+_musical notes repeat in octaves of twelve semitones and 7 + 5 = 12._
