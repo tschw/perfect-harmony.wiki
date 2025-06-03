@@ -111,4 +111,5 @@ D-Major, and so on - this way walking clockwise around the Circle of Fifths:
 Similarly we can walk counter-clockwise, lowering the B to B♭ going to F-Major,
 lowering E to E♭ to B♭-Major, and so on:
 
-![Piano Keys CoF Walk CCW](https://github.com/user-attachments/assets/536f6af1-45db-4d13-a00d-6a9f6c4c05d7)
+![Piano Keys CoF Walk CCW](https://github.com/user-attachments/assets/a506d2ac-30f8-4025-a72b-057bd60101ea)
+
