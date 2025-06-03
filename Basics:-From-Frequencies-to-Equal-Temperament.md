@@ -146,8 +146,8 @@ Bingo! We arrive back at 440 Hz!
 
 These frequencies are called Equal Temperament and what non-historical,
 musical instruments are typically being tuned to. 440 Hz is an A, so the
-corresponding note names are A, A#, B, C, C#, D, D#, E, F, F#, G, G#,
-finally repeated A and A# again.
+corresponding note names are A, A♯ or B♭, B, C, C♯ or D♭, D, D♯ or E♭, E,
+F, F♯ or G♭, G, G♯ or A♭, finally repeated A and A♯ or B♭ again.
 
 Allowing to leave the single octave like this...
 ```javascript
@@ -156,7 +156,7 @@ for (i = 12; i < 14; ++i) {
 	console.log(note);
 }
 ```
-..the last two values we get are A and A# in the next octave:
+..the last two values we get are A and A♯ or B♭ in the next octave:
 ```verbatim
 880
 932.3275230361799
