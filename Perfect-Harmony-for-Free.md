@@ -9,11 +9,11 @@ That however may go a longer way than you think. Yes, you can not suck at
 music and still be a rebel ;-).
 
 Did Stevie Wonder know when singing about perfect harmony that the
-[structure of the piano keyboard](../Basics:-Derivation-and-Discussion-of-the-Natural-Pentatonic-and-Heptatonic)
+[structure of the piano keyboard](./Basics:-Derivation-and-Discussion-of-the-Natural-Pentatonic-and-Heptatonic)
 was not invented by humans at all, but in fact reflects
 something that's just simply there, as it emerges from the fact that there
 are twelve musical notes and
-[how these are derived](../Basics:-From-Frequencies-to-Equal-Temperament), entirely by pure logic?
+[how these are derived](./Basics:-From-Frequencies-to-Equal-Temperament), entirely by pure logic?
 
 Maybe. Did you?
 
