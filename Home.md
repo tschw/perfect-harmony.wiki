@@ -8,10 +8,12 @@ of things as good as I can and not make things up.
 That however may go a longer way than you think. Yes, you can not suck at
 music and still be a rebel.
 
-Did Stevie Wonder know when singing about perfect harmony that the structure
-of the piano keyboard was not invented by humans at all, but in fact reflects
-something that's just simlpy there, as it emerges from the fact that there
-are twelve musical notes and how these are derived, entirely by pure logic?
+Did Stevie Wonder know when singing about perfect harmony that the
+[structure of the piano keyboard](../Basics:-Derivation-and-Discussion-of-the-Natural-Pentatonic-and-Heptatonic)
+was not invented by humans at all, but in fact reflects
+something that's just simply there, as it emerges from the fact that there
+are twelve musical notes and
+[how these are derived](../Basics:-From-Frequencies-to-Equal-Temperament), entirely by pure logic?
 
 Maybe. Did you?
 
@@ -45,7 +47,7 @@ so you can focus more on playing and maintain a balanced and foolishly artful
 mindset, sensitive to emotion for your inspiration!
 
 **(*)** _The example image shows a zoom by factor 710 around -0.5481-i*0.5333,_
-_colorized chosing each pixel's hue based on the number of iterations taken_
+_colorized choosing each pixel's hue based on the number of iterations taken_
 _to prove divergence, at most taking 155 thereof. Considering shapes anywhere_
 _in the entire fractal, their diversity is still much higher than I can show_
 _in a single picture, however, my key point here is that what we're looking_
