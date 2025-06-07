@@ -6,7 +6,7 @@ inspiring (but non-scientific) art in their own right. Instead, I will stick
 to the exploration and discovery of hard facts here, try to get to the bottom
 of things as good as I can and not make things up.
 That however may go a longer way than you think. Yes, you can not suck at
-music and still be a rebel.
+music and still be a rebel ;-).
 
 Did Stevie Wonder know when singing about perfect harmony that the
 [structure of the piano keyboard](../Basics:-Derivation-and-Discussion-of-the-Natural-Pentatonic-and-Heptatonic)
