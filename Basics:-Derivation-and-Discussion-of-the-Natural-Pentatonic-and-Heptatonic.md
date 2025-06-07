@@ -1,5 +1,3 @@
-### Derivation and Discussion of the Natural Tonalities ###
-
 As previously discussed, stepping in fifths lets us derive the musical notes.
 Five notes derived from four of such steps resemble a _natural pentatonic
 tonality_, while the first note is the root of its major mode. So starting at
@@ -126,9 +124,9 @@ lowering E to E♭ to B♭-Major, and so on:
 
 ![Piano Keys CoF Walk CCW](https://github.com/user-attachments/assets/a506d2ac-30f8-4025-a72b-057bd60101ea)
 
-#### Naming and Counting Conventions in Music ####
+### Naming and Counting Conventions in Music ###
 
-##### Scale, Tonality and Key #####
+#### Scale, Tonality and Key ####
 
 Music jargon can be very ambiguous. _Scale_ might be the worst word,
 as it is commonly being used to mean several related but not quite
@@ -170,7 +168,7 @@ F♯ | D♯ | F♯ C♯ G♯ D♯ A♯ E♯
 C♯ | A♯ | F♯ C♯ G♯ D♯ A♯ E♯ B♯
 
 
-##### Intervals and Scale Degrees #####
+#### Intervals and Scale Degrees ####
 
 Intervals are distances between notes, but they are not counted as
 differences but traditionally on a specific musical scale, depending on
@@ -214,7 +212,7 @@ Distance | Interval | Inversion | Natural Scale Degrees
 10 | ♭7 | ♯2 | 2 3 5 6 7
 11 | ♯7 | ♭2 | 1 4
 
-##### Chords, Chord Inversions and Voicings #####
+#### Chords, Chord Inversions and Voicings ####
 
 When playing more than just an interval at the same time we call that
 a _chord_ - or a _triad_ in the special case of three notes.
@@ -238,7 +236,7 @@ Interval > 8 | to same note < 8
 13 | 6
 14 | 7
 
-##### Modes #####
+#### Modes ####
 
 The _mode_ describes the gravitational center of harmony and meldoy of
 a piece or part thereof. It is very often also the note / chord root of
