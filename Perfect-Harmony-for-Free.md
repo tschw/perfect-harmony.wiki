@@ -23,7 +23,7 @@ Just like the Mandelbrot fractal, which Benoit Mandelbrot found visualizing
 the convergence characteristics of a series emerging from the astonishingly
 simple formula x²+x for calculating the respective next x letting it start
 centered around the origin of the complex plane **(*)**, the aspects of
-harmony I discuss here are discoveries rather than not inventions!
+harmony I discuss here are discoveries rather than inventions!
 
 The theory behind music is primarily analytical combinatorics, attempting
 to mathematically explain why certain constructs sound well. It can be used
