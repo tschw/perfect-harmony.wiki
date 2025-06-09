@@ -2,16 +2,16 @@ Sounds we perceive are vibrations, usually of air, picked up by our ears.
 When we half the length of a string (like tapping the 12th fret on a guitar,
 for example) and pluck it, we get the same musical note just higher. In this
 case, the string swings twice as fast or, in other, more technical terms;
-has twice the frequency.
+has twice the _frequency_.
 Together with the note from a string swinging at full length we get the most
-consonant (musically pleasing in the sense of least tension and highest
-amount of neutrality) interval, called an "octave" **(*)**.
+_consonant_, that is musically pleasing in the sense of least tension and
+highest amount of neutrality, _interval_ called an _octave_ **(*)**.
                                                                              
 When we take a third of the string instead, we have the string swing three
-times as fast and get a so called "perfect fifth" **(*)** in the next octave.
+times as fast and get a so called _perfect fifth_ **(*)** in the next octave.
 This too sounds consonant, but introduces some harmonic content rather than
-just repeating the note - it's the next consonant interval (a.k.a. the 2nd
-"harmonic" or "overtone" when talking about components of complex sounds
+just repeating the note - it's the next consonant _interval_ (a.k.a. the 2nd
+_harmonic_ or _overtone_ when talking about components of complex sounds
 as from a single note played on an actual instrument rather than a measure of
 distance in musical composition).
 
@@ -28,8 +28,8 @@ dissonant real soon.
 
 So let's instead examine what we get from stacking up perfect fifths and
 look at where it gets us in the octave between 440 and 880 Hertz. This unit
-refers to frequency and means "periods (that is repetitions of a waveform /
-vibrations) per second".
+refers to frequency and means _periods_ (that is repetitions of a waveform /
+vibrations) _per second_.
                                                                              
 One octave higher means twice as many swings in the same amount of time,
 so we divide by two until we're in the frequency range of a single octave:
@@ -113,7 +113,8 @@ The little program produces the following output:
 Turns out the factors are very similar!
                                                                             
 Applying the factor once more we want to arrive at an octave, so let's make
-that happen choosing the factor to be the 12th root of two:
+that happen choosing the factor to be the 12th root of two (which happens to
+be 1.05946...):
 
 ```javascript
 for (i = 0; i < 14; ++i) {
@@ -144,7 +145,7 @@ The little program produces the following output:
 
 Bingo! We arrive back at 440 Hz!
 
-These frequencies are called Equal Temperament and what non-historical,
+These frequencies are called _equal temperament_ and what non-historical,
 musical instruments are typically being tuned to. 440 Hz is an A, so the
 corresponding note names are A, A♯ or B♭, B, C, C♯ or D♭, D, D♯ or E♭, E,
 F, F♯ or G♭, G, G♯ or A♭, finally repeated A and A♯ or B♭ again.
@@ -162,10 +163,13 @@ for (i = 12; i < 14; ++i) {
 932.3275230361799
 ```
 
-**(*)** _The names of the intervals may seem off without prior knowledge in music_
-_here. That is so because they refer to positions within musical scales which_
-_are selections of the twelve notes and beyond the scope of this discussion._
-_Sorting the twelve notes we derive arranges neighboring notes with the distance_
-_of a **semitone** in respect to each other. The **fifth** is at a distance of **7 semitones**,_
-_ahead, but can also be reached going back by **5 semitones**, called a **fourth**, because_
-_musical notes repeat in octaves of twelve semitones and 7 + 5 = 12._
+**(*)** _The names of the intervals may seem off without prior knowledge in_
+_music here. That is so because they refer to positions within musical_
+_**scales**, which are selections of the twelve notes and beyond the scope_
+_of this discussion, and instead detailed in [this article](./Basics:-Derivation-and-Discussion-of-the-Natural-Pentatonic-and-Heptatonic)._
+
+_Sorting the twelve notes, as we do here, we derive neighboring notes with the_
+_distance of a **semitone** in respect to each other. The **fifth** is at a_
+_distance of **7 semitones** ahead, but can also be reached going back by_
+_**5 semitones**, (called a **fourth**), because musical notes repeat in_
+_octaves of twelve semitones and 7 + 5 = 12._
