@@ -44,7 +44,8 @@ but could be more difficult to find.
 That's why I keep developing this app and why I believe that it is valuable.
 Let the computer help you with your potentially vibe-killing "math homework"
 so you can focus more on playing and maintain a balanced and foolishly artful
-mindset, sensitive to emotion for your inspiration!
+mindset, sensitive to emotion for your inspiration! At least that's
+[what works for me](./My-Approach-to-Improvisation-and-Composition).
 
 **(*)** _The example image shows a zoom by factor 710 around -0.5481-i*0.5333,_
 _colorized choosing each pixel's hue based on the number of iterations taken_
