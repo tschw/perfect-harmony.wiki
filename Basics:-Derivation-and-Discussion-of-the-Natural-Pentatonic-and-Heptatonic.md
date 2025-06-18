@@ -64,12 +64,11 @@ inverse represented by the black keys in case of C-Major - must lie in their
 middle! These three natural pentatonic structures have a respective distance
 of 5-7 semitones from the one that corresponds to the heptatonic; a fifth
 down, 5 semitones, same as a fourth up, a tritone, 6 semitones, a fancy name
-for a flat or diminished fifth or sharp or augmented fourth, and a fifth up,
-7 semitones (which also, as just to mention it for the sake of completeness,
-symmetrically is the same as a fourth down - a fourth and a fifth sum up to
-an octave, the tritone in their middle, but at the complete opposite side of
-the circle of fifths). These distances are depicted by the yellow, blue and
-red arrows in above figure.
+for a flat or diminished fifth or sharp or augmented fourth (both having the
+same distance of six semitones in both directions), and a fifth up, that is 
+7 semitones ahead (see below for a complete discussion os musical intervals).
+These distances are depicted by the yellow, blue and red arrows in above
+figure.
 
 The following figure shows how the piano keyboard reflects these natural
 pentatonic structures and how the note of C-Major, reflected by the white keys,
@@ -212,20 +211,32 @@ Distance | Interval | Inversion | Natural Scale Degrees
 10 | ♭7 | ♯2 | 2 3 5 6 7
 11 | ♯7 | ♭2 | 1 4
 
-#### Chords, Chord Inversions and Voicings ####
+#### Chords, Triads, Extensions, Inversions and Voicings ####
 
 When playing more than just an interval at the same time we call that
 a _chord_ - or a _triad_ in the special case of three notes.
 The most typical triads consist of a major or minor third, followed by a
 fifth (which happens to lie a respective minor or major third above the
-first third). In cases when the root is not the note with the lowest
-pitch, we speak of the Inversions of a chord, however, there are often
+first third). The first third decides whether we call it a major or minor
+chord. If the third is not a real third but diminished or augmented (that
+is, they technically the distance of a second or fourth, see above for
+details on musical intervals) it is called a *suspended* chord.
+
+In cases when the root is not the note with the lowest
+pitch, we speak of _inversions_ of a chord, however, there are often
 multiple ambiguous ways to notate chords, and for chords more complex
 than simple traids are difficult to enumerate. In cases like that it is
-easier to think of these as so called Voicings, which describe which
-octave is chosen for each individual respective note in the chord, and
-spell that out where it matters. In this case the intervals are often
-just counted into the next octave:
+often easier to notate them in terms of their _voicings_, that is spell
+out which note belongs into which octave where it matters:
+
+When a chord name is followed by a slash and a note name and the chord
+contains that note, it is usually to select the inversion based on that
+note, if the note is not present, it is supposed to be added.
+Typically denote _pedal notes_, ones that are held steady while others
+change, in chord progressions.
+
+For _chord extension_, that is adding harmonic content with additional
+notes, the intervals are often just counted into the next octave:
 
 Interval > 8 | to same note < 8
 -------------| ----------------
@@ -247,8 +258,9 @@ to sound happier than centering around A, in which case we're playing _in
 minor_ also called _Aeolian_. Logically, you can use any scale degree as
 the center point. Playing E to E is sometimes said to sound Spanish, and
 as all the modes have names, that one is called _Phrygian_. Knowing these
-names may (or may not) help you memorize traits of the corresponding
-scale degree.
+names may (or may not) help you memorize the shapes of the corresponding
+scale degrees and provides a means to refer to them without depending on
+a fixed starting point for counting.
 
 Scale Degree | Mode Name | Natural Intervals
 -------------| ----------| ------------------
