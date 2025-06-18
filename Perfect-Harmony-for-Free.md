@@ -1,7 +1,7 @@
 In this Wiki I will accumulate background information on music theory in an
 honest, scientific and hopefully (mostly) cheese-free fashion, making it
 publicly available for free. I do not believe in secrets or deliberate
-obscurity spread by marketeers trying to sell their products, which may be
+obscurity spread by marketers trying to sell their products, which may be
 inspiring (but non-scientific) art in their own right. Instead, I will stick
 to the exploration and discovery of hard facts here, try to get to the bottom
 of things as good as I can and not make things up.
