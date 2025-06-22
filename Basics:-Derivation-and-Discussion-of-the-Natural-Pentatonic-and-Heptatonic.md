@@ -217,26 +217,34 @@ When playing more than just an interval at the same time we call that
 a _chord_ - or a _triad_ in the special case of three notes.
 The most typical triads consist of a major or minor third, followed by a
 fifth (which happens to lie a respective minor or major third above the
-first third). The first third decides whether we call it a major or minor
+first third). The third decides whether we call it a major or minor
 chord. If the third is not a real third but diminished or augmented (that
 is, they technically the distance of a second or fourth, see above for
-details on musical intervals) it is called a *suspended* chord.
+details on musical intervals) it is called a _suspended_ chord. If the
+chord is said to be _diminished_ or _augmented_ it means its fifth is
+(e.g. two consecutive minor thirds yield a diminished minor triad, two
+major ones an augmented major one).
 
 In cases when the root is not the note with the lowest
 pitch, we speak of _inversions_ of a chord, however, there are often
 multiple ambiguous ways to notate chords, and for chords more complex
-than simple traids are difficult to enumerate. In cases like that it is
-often easier to notate them in terms of their _voicings_, that is spell
-out which note belongs into which octave where it matters:
+than simple traids the inversions can become difficult to enumerate.
+In cases like that it is often easier to notate them in terms of their
+_voicings_, that is spell out which note belongs into which octave where
+it matters:
 
-When a chord name is followed by a slash and a note name and the chord
+When a chord name is followed by a slash and a note name, and the chord
 contains that note, it is usually to select the inversion based on that
-note, if the note is not present, it is supposed to be added.
-Typically denote _pedal notes_, ones that are held steady while others
-change, in chord progressions.
+note, put that note into the bass or hold it steady (see below), if the
+note is not present, it is supposed to be added.
+
+If multiple consecutive chords are notated with a slash followed by the
+same note, it usually means that it's a _pedal note_, one that is to be
+held steady while others change over the chord progression (those were
+historically to be played via pedal on an organ).
 
 For _chord extension_, that is adding harmonic content with additional
-notes, the intervals are often just counted into the next octave:
+notes, the intervals are often counted into the next octave:
 
 Interval > 8 | to same note < 8
 -------------| ----------------
@@ -263,7 +271,7 @@ scale degrees and provides a means to refer to them without depending on
 a fixed starting point for counting.
 
 Scale Degree | Mode Name | Natural Intervals
--------------| ----------| ------------------
+-------------| ----------| -----------------
 1 | Ionian | ♯2 ♯3 4 5 ♯6 ♯7
 2 | Dorian | ♯2 ♭3 4 5 ♯6 ♭7
 3 | Phrygian | ♭2 ♭3 4 5 ♭6 ♭7
@@ -271,3 +279,39 @@ Scale Degree | Mode Name | Natural Intervals
 5 | Mixolydian | ♯2 ♯3 4 5 ♯6 ♭7
 6 | Aeolian | ♯2 ♭3 4 5 ♭6 ♭7
 7 | Locrian | ♭2 ♭3 4 ♭5 ♭6 ♭7
+
+In fact, as any mode can be used as the _tonic_ (tonal center), it makes
+some sense to count that mode as the first degree. Ionian (a.k.a. Major)
+and Aeolian (a.k.a. Natural Minor) are the most common, conventionally
+notated as upper and lower case roman numerals (but since that is rather
+limiting and potentially reduces readability I won't do that here). The
+following table lets you translate scale degrees in respect to any mode
+to refer to Ionian. For example, if your piece is in Minor, read column
+six to translate its scale degrees corresponding to respective rows to
+ones referring to Major (compatible to the counting used in the interval
+table above):
+
+1 | 2 | 3 | 4 | 5 | 6 | 7
+--| --| --| --| --| --| -
+1 | 2 | 3 | 4 | 5 | 6 | 7
+2 | 3 | 4 | 5 | 6 | 7 | 1
+3 | 4 | 5 | 6 | 7 | 1 | 2
+4 | 5 | 6 | 7 | 1 | 2 | 3
+5 | 6 | 7 | 1 | 2 | 3 | 4
+6 | 7 | 1 | 2 | 3 | 4 | 5
+7 | 1 | 2 | 3 | 4 | 5 | 6
+
+The following table can be used to translate back. For example, read
+column six to translate scale degrees corresponding to respetive rows
+referring to Major (compatible to the counting used in the interval
+table above) to ones referring to Minor:
+
+1 | 2 | 3 | 4 | 5 | 6 | 7
+--| --| --| --| --| --| -
+1 | 7 | 6 | 5 | 4 | 3 | 2
+2 | 1 | 7 | 6 | 5 | 4 | 3
+3 | 2 | 1 | 7 | 6 | 5 | 4
+4 | 3 | 2 | 1 | 7 | 6 | 5
+5 | 4 | 3 | 2 | 1 | 7 | 6
+6 | 5 | 4 | 3 | 2 | 1 | 7
+7 | 6 | 5 | 4 | 3 | 2 | 1
