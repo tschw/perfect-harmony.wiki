@@ -17,6 +17,8 @@ are twelve musical notes and
 
 Maybe. Did you?
 
+These consideration have gone into [how the app enumerates harmonic structures](./On-the-enumeration-and-classification-of-tonalities-and-harmonic-structures).
+
 ![Mandelbrot](https://github.com/user-attachments/assets/f8101e0a-0ec1-480a-8901-bf5e6ac83732)
 
 Just like the Mandelbrot fractal, which Benoit Mandelbrot found visualizing
